@@ -2,15 +2,23 @@
 
 [项目主页](https://bevelic.com/) · [技术博客](https://bevelic.dev/) · [维护者 @barogram](https://github.com/barogram)
 
-这里收录 Java 公共库和前后端应用。开发工具由 [@barogram](https://github.com/barogram) 在个人仓库维护，下面的链接直接指向源码和文档。
+## 把时间还给创造 · More time to create
 
-## 开发工具
+北纬海狸从一本技术博客开始。写下一个解法，可以让下一个人少走一段弯路。把解法做成开源软件，还能让每次重复的操作都简单一点。
 
-- **[Agent Relay](https://github.com/barogram/AgentRelayNext)** · 在独立的 Git 工作树里实现改动，交给另一个 Agent 只读评审。合并前可以一起查看代码差异、测试结果和评审意见。
+我们开发、发布并维护日常用得上的工具。你可以直接下载软件，阅读源码，或把一段改进带回自己的项目。具体使用与分发条件见各仓库的许可证。
+
+*We build and publish open-source tools that make everyday work easier. Explore the code, try a release, or tell us what slows you down.*
+
+## 开源软件 · Software
+
 - **[CFDeck](https://github.com/barogram/CFDeck)** · 在桌面和 Android 上管理 Cloudflare 的 DNS、Tunnel、Access 和 R2。[查看支持的平台](https://cfdeck.bevelic.dev/)
 - **[Lyra](https://github.com/barogram/lyra)** · 为自托管音乐库补齐歌词和标签，查找重复曲目。[阅读使用手册](https://barogram.github.io/lyra/)
+- **[HomeHub](https://github.com/barogram/HomeHub)** · 为家庭网络整理服务入口，集中查看设备和主机状态。
 
-## 组织仓库
+以上项目由 [@barogram](https://github.com/barogram) 在个人仓库维护。
+
+## 组织仓库 · Repositories
 
 | 方向 | 代码入口 |
 | --- | --- |
