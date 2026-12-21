@@ -1,6 +1,6 @@
 # Bevelic · 北纬海狸
 
-[项目主页](https://bevelic.com/) · [技术博客](https://bevelic.dev/) · [维护者 @barogram](https://github.com/barogram)
+[项目主页](https://bevelic.com/) · [技术博客](https://bevelic.dev/) · 维护者：[@lvshp](https://github.com/lvshp)、 [@barogram](https://github.com/barogram)
 
 ## 把时间还给创造 · More time to create
 
