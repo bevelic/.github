@@ -69,6 +69,13 @@
 **[BevelicGallery](https://github.com/barogram/BevelicGallery)** &nbsp;·&nbsp; [订阅说明](https://github.com/barogram/BevelicGallery#添加订阅)\
 在 LiveContainer 或 SideStore 中订阅 iOS 应用。
 
+## 维护者项目 · [@lvshp](https://github.com/lvshp)
+
+<a href="https://github.com/lvshp/audiobookshelf-Mac-audilse"><img align="left" width="40" src="https://raw.githubusercontent.com/bevelic/.github/main/profile/assets/audilse.png" alt="Audilse"></a>
+
+**[Audilse](https://github.com/lvshp/audiobookshelf-Mac-audilse)** &nbsp;·&nbsp; [Apple 芯片版](https://github.com/lvshp/audiobookshelf-Mac-audilse/releases/latest)\
+在 Mac 上离线收听有声书和播客，与 Audiobookshelf 同步播放进度。
+
 ## 反馈与支持
 
 请在对应仓库提交 Issue，附上软件版本、运行环境和复现步骤。上传日志或截图前，请移除账号、令牌及个人信息。

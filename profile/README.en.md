@@ -69,6 +69,13 @@ Organize links to self-hosted services and monitor hosts and containers.
 **[BevelicGallery](https://github.com/barogram/BevelicGallery)** &nbsp;·&nbsp; [Add the source](https://github.com/barogram/BevelicGallery#添加订阅)\
 Subscribe to iPhone and iPad app updates in LiveContainer or SideStore.
 
+## Projects by [@lvshp](https://github.com/lvshp)
+
+<a href="https://github.com/lvshp/audiobookshelf-Mac-audilse"><img align="left" width="40" src="https://raw.githubusercontent.com/bevelic/.github/main/profile/assets/audilse.png" alt="Audilse"></a>
+
+**[Audilse](https://github.com/lvshp/audiobookshelf-Mac-audilse)** &nbsp;·&nbsp; [Apple silicon DMG](https://github.com/lvshp/audiobookshelf-Mac-audilse/releases/latest)\
+Play audiobooks and podcasts offline on your Mac and sync your progress with Audiobookshelf.
+
 ## Feedback and support
 
 Open an issue in the project repository to report a bug. Include the version, environment and steps to reproduce. Remove credentials and personal information from logs and screenshots.
