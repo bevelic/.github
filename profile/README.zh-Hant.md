@@ -11,7 +11,11 @@
   <a href="https://github.com/bevelic/.github/blob/main/profile/README.md">简体中文</a> &nbsp;·&nbsp; <strong>繁體中文</strong> &nbsp;·&nbsp; <a href="https://github.com/bevelic/.github/blob/main/profile/README.en.md">English</a>
 </p>
 
-**北緯海狸** 始於一個[技術部落格](https://bevelic.dev/)。我們開發 Mac 和 iPhone App，也維護 Java 開發工具。
+**Bevelic 北緯海狸**是一間獨立軟體工作室。我們為電腦與行動裝置設計應用程式，也開發可在個人伺服器上執行的工具。
+
+我們希望軟體能記住你的選擇，減少重複操作，讓你專注於手邊的工作。
+
+[關於工作室](https://bevelic.com/zh-hant/about/) &nbsp;·&nbsp; [技術部落格](https://bevelic.dev/) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@Bevelic)
 
 ## 主要專案
 
@@ -72,5 +76,5 @@
 維護者 &nbsp; [@lvshp](https://github.com/lvshp) · [@barogram](https://github.com/barogram) · [support@bevelic.com](mailto:support@bevelic.com)
 
 <p align="center">
-  <a href="https://bevelic.com/zh-hant/">官網</a> &nbsp;·&nbsp; <a href="https://bevelic.com/zh-hant/brand/">品牌資源</a> &nbsp;·&nbsp; <a href="https://bevelic.com/zh-hant/support/">使用與支援</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@Bevelic">YouTube</a>
+  <a href="https://bevelic.com/zh-hant/">官網</a> &nbsp;·&nbsp; <a href="https://bevelic.com/zh-hant/brand/">品牌資源</a> &nbsp;·&nbsp; <a href="https://bevelic.com/zh-hant/support/">使用與支援</a>
 </p>

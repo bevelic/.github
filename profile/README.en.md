@@ -11,7 +11,11 @@
   <a href="https://github.com/bevelic/.github/blob/main/profile/README.md">简体中文</a> &nbsp;·&nbsp; <a href="https://github.com/bevelic/.github/blob/main/profile/README.zh-Hant.md">繁體中文</a> &nbsp;·&nbsp; <strong>English</strong>
 </p>
 
-**Bevelic** began as a [technical blog](https://bevelic.dev/) in Chinese. We build native Mac and iPhone apps and tools for Java developers.
+**Bevelic** is an independent software studio. We design desktop and mobile apps and build tools you can run on your own server.
+
+We want our software to remember your preferences and take care of repetitive tasks so you can focus on your work.
+
+[About](https://bevelic.com/en/about/) &nbsp;·&nbsp; [Blog in Chinese](https://bevelic.dev/) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@Bevelic)
 
 ## Featured projects
 
@@ -72,5 +76,5 @@ Open an issue in the project repository to report a bug. Include the version, en
 Maintainers &nbsp; [@lvshp](https://github.com/lvshp) · [@barogram](https://github.com/barogram) · [support@bevelic.com](mailto:support@bevelic.com)
 
 <p align="center">
-  <a href="https://bevelic.com/en/">Website</a> &nbsp;·&nbsp; <a href="https://bevelic.com/en/brand/">Brand assets</a> &nbsp;·&nbsp; <a href="https://bevelic.com/en/support/">Support</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@Bevelic">YouTube</a>
+  <a href="https://bevelic.com/en/">Website</a> &nbsp;·&nbsp; <a href="https://bevelic.com/en/brand/">Brand assets</a> &nbsp;·&nbsp; <a href="https://bevelic.com/en/support/">Support</a>
 </p>
